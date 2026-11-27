@@ -1,0 +1,6 @@
+Fault_Rate,Baseline_Resilience,Recovered_Resilience,Recovery_Gain
+0.0,1.0,0.35,-0.65
+0.15,1.0,0.0969,-0.9031
+0.3,1.0,0.075,-0.925
+0.5,1.0,0.05,-0.95
+0.7,1.0,0.0625,-0.9375
